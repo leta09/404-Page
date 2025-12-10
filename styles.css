@@ -1,0 +1,153 @@
+/* Write your CSS code here */
+
+/*
+  Josh's Custom CSS Reset
+  https://www.joshwcomeau.com/css/custom-css-reset/
+*/
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        interpolate-size: allow-keywords;
+    }
+}
+
+body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+}
+
+p {
+    text-wrap: pretty;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    text-wrap: balance;
+}
+
+#root,
+#__next {
+    isolation: isolate;
+}
+
+:root{
+    --magenta: #FF4DA6;
+    --white: #F8F9FA;
+    --lavander: #CDB4DB;
+    --blue: #008080;
+    --violet: #6A0DAD;
+    --gray: #212529;
+}
+html{
+    width: 100%;
+    height: 100%;
+}
+body{
+    width: 100dvw;
+    height: 100dvh;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(90deg, var(--magenta), var(--lavander));
+    background-size: 300% 300%;
+    animation: gradient 3s alternate infinite;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    color: var(--gray);
+    font-family: "Open Sans", sans-serif;
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+    color: var(--gray);
+}
+
+ @keyframes gradient {
+     0% {
+         background-position: 0%;
+     }
+
+     100% {
+         background-position: 100%;
+     }
+ }
+main{
+    padding: 2rem 3rem;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:2rem;
+}
+h1{
+    font-family: "Vampiro One",system-ui;
+    font-size: clamp(2rem, 8vw, 6rem);
+    color: var(--violet);
+    margin-top: 2rem;
+}
+.text{
+    padding: 0 4rem;
+}
+a{
+    color: var(--blue);
+}
+@keyframes anim {
+    0%{
+        transform: translateY(0);
+    }
+    100%{
+        transform: translateY(20px);
+    }
+    
+}
+
+.animation-1{
+    animation: anim 0.3s ease-in-out infinite alternate;
+    display: inline-block;
+}
+
+.animation-2 {
+    animation: anim 0.3s ease-in-out infinite alternate;
+    display: inline-block;
+    animation-delay: 0.1s;
+}
